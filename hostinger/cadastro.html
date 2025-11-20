@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <div class="center-box">
+        <h2>Criar Conta</h2>
+
+        <form id="formCadastro">
+            <label>Nome</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label>E-mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <label>Usuário</label>
+            <input type="text" id="usuario" name="usuario" required>
+
+            <label>Senha</label>
+            <input type="password" id="senha" name="senha" required>
+
+            <button type="submit" class="btn">Cadastrar</button>
+        </form>
+
+        <p class="small">
+            Já tem conta? <a href="index.html">Entrar</a>
+        </p>
+    </div>
+
+    <script src="js/cadastro.js"></script>
+</body>
+</html>
